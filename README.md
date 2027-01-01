@@ -1,5 +1,13 @@
 # EventGhostPlus for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/DaBIGOne/EventGhostPlus
+- Original author(s): dabigone
+- Licence: No explicit licence file; all rights remain with the original author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of EventGhostPlus 1.1.3 by Da BIG One to MediaPortal 1.39
 (x86/x64). The process plugin sends MediaPortal events to EventGhost and accepts
 events from EventGhost over its network interface.
